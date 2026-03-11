@@ -19,7 +19,6 @@
 - All required keys (`room`, `player`, `bot`, `item`, `directions`) are present in `data.json`
 - Room layout rows in `data.json` are all the same length
 
----
 
 ## Dependencies
 
@@ -41,7 +40,6 @@
 | GitHub | Repository hosting and task board |
 | Any Python-compatible text editor or IDE | Development (VS Code recommended) |
 
----
 
 ## Constraints
 
