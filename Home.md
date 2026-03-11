@@ -28,4 +28,4 @@ TBD
 | Implement parser and playable room end-to-end | ✅ Done |
 | Set up GitHub repo with Wiki and Task Board | ✅ Done |
 
-**Task Board:** [https://github.com/users/nickkvu/projects/1]
+**Task Board:** [Link](https://github.com/users/nickkvu/projects/1)
