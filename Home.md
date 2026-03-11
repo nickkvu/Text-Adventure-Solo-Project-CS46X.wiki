@@ -6,6 +6,8 @@
 
 **Repository:** [Text-Adventure-Solo-Project-CS46X](https://github.com/nickkvu/Text-Adventure-Solo-Project-CS46X)
 
+**User Guide:** [PDF](https://github.com/nickkvu/Text-Adventure-Solo-Project-CS46X/blob/main/documents/user_guide.pdf)
+
 ## About
 This text adventure game is a Python-based game inspired by the mobile game Brawl Stars. The player navigates a grid-based arena, picks up weapons, and eliminates enemy bots to clear rooms and progress through the game.
 
