@@ -26,10 +26,7 @@ python main.py
 ## Wiki Pages
 
 - [[Home]]
-- [[Requirements]]
-- [[Architecture and Design]]
-- [[Development Log]]
-- [[Testing]]
+
 
 ## Final Sprint Status — Sprint 3 ✅ Complete
 
