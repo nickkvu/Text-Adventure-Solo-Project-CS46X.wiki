@@ -50,7 +50,7 @@ python -m unittest test_game -v
 | [[Release Plan & Notes]] | Sprint-by-sprint release notes and known issues |
 | [[Demo Script]] | Step-by-step walkthrough for demonstrating the final build |
 | [[Handoff, Reflection, and Future Work]] | Current state, reflection, and prioritized future work |
-| [[GenAI Usage Log & Citations]] | Generative AI usage log per course policy |
+| [[GenAI Usage Log & Citation]] | Generative AI usage log per course policy |
 
 ---
 
