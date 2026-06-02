@@ -45,9 +45,9 @@ python -m unittest test_game -v
 | [[System Design]] | Architecture, class hierarchy, and component descriptions |
 | [[Assumptions, Dependencies & Constraints]] | Environment assumptions, runtime dependencies, technical constraints |
 | [[Decision Log]] | Key design decisions made during development |
-| [[Developer Setup and Project Conventions]] | Setup, project structure, configuration reference |
+| [[Developer Setup & Project Conventions]] | Setup, project structure, configuration reference |
 | [[Team Standards for Development]] | Coding standards, testing standards, branching, CI/CD |
-| [[Release Plan and Notes]] | Sprint-by-sprint release notes and known issues |
+| [[Release Plan & Notes]] | Sprint-by-sprint release notes and known issues |
 | [[Demo Script]] | Step-by-step walkthrough for demonstrating the final build |
 | [[Handoff, Reflection, and Future Work]] | Current state, reflection, and prioritized future work |
 | [[GenAI Usage Log and Citations]] | Generative AI usage log per course policy |
