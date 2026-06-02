@@ -33,6 +33,8 @@ python -m coverage report --include="entity.py,player.py,bot.py,item.py,room.py,
 ```
 
 ## Project Structure
+
+```
 Text-Adventure-Solo-Project-CS46X/
 ├── main.py         # Entry point — run this to start the game
 ├── entity.py       # Base Entity class (parent of Player, Bot, Item)
@@ -44,6 +46,7 @@ Text-Adventure-Solo-Project-CS46X/
 ├── data.json       # All game data — layouts, stats, glyphs, screens
 ├── test_game.py    # Full unit test suite (111 tests, 13 test classes)
 └── README.md       # Quick start guide
+```
 
 ## Game Configuration
 
