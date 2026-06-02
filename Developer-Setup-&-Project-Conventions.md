@@ -2,16 +2,15 @@
 
 ## Requirements
 - Python 3.7 or later
-- No external libraries required
+- No external libraries required to run the game or test suite
+- `coverage` module (optional, pip install only) — needed only for coverage reporting
 
-
-##  Getting the Code
+## Getting the Code
 
 ```bash
 git clone https://github.com/nickkvu/Text-Adventure-Solo-Project-CS46X.git
 cd Text-Adventure-Solo-Project-CS46X
-``` 
-
+```
 
 ## Running the Game
 
@@ -19,22 +18,18 @@ cd Text-Adventure-Solo-Project-CS46X
 python main.py
 ```
 
+## Running the Test Suite
+
+```bash
+python -m unittest test_game -v
+```
+
+## Running Coverage Report (optional)
+
+```bash
+pip install coverage
+python -m coverage run -m unittest test_game
+python -m coverage report --include="entity.py,player.py,bot.py,item.py,room.py,parser.py"
+```
 
 ## Project Structure
-```
-Text-Adventure-Solo-Project-CS46X/
-├── main.py         # Entry point — run this to start the game
-├── entity.py       # Base Entity class
-├── player.py       # Player class
-├── bot.py          # Bot class
-├── item.py         # Item/weapon class
-├── room.py         # Room class
-├── parser.py       # Command parser
-├── data.json       # All game data
-└── README.md       # Quick start guide
-```
-
-
-## Game Configuration
-
-All tunable values will live in the `data.json` file. You can change these without touching any Python code.
