@@ -43,7 +43,7 @@ python -m unittest test_game -v
 | [[Project Overview & Goals]] | Summary, user stories, and full feature checklist |
 | [[Requirements & Scope]] | Functional requirements, risks, and out-of-scope items |
 | [[System Design]] | Architecture, class hierarchy, and component descriptions |
-| [[Assumptions, Dependencies, & Constraints]] | Environment assumptions, runtime dependencies, technical constraints |
+| [[Assumptions, Dependencies & Constraints]] | Environment assumptions, runtime dependencies, technical constraints |
 | [[Decision Log]] | Key design decisions made during development |
 | [[Developer Setup and Project Conventions]] | Setup, project structure, configuration reference |
 | [[Team Standards for Development]] | Coding standards, testing standards, branching, CI/CD |
