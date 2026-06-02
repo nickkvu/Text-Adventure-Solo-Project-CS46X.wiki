@@ -41,7 +41,7 @@ python -m unittest test_game -v
 |---|---|
 | [[Home]] | This page |
 | [[Project Overview & Goals]] | Summary, user stories, and full feature checklist |
-| [[Requirements and Scope]] | Functional requirements, risks, and out-of-scope items |
+| [[Requirements & Scope]] | Functional requirements, risks, and out-of-scope items |
 | [[System Design]] | Architecture, class hierarchy, and component descriptions |
 | [[Assumptions, Dependencies, & Constraints]] | Environment assumptions, runtime dependencies, technical constraints |
 | [[Decision Log]] | Key design decisions made during development |
